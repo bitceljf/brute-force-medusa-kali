@@ -1,3 +1,1 @@
-TEXTO PRONTO PARA COLAR NA DESCRIÇÃO DE ENTREGA NA DIO:
-
 Repositório contendo a implementação e documentação completa do desafio prático de Ethical Hacking (Simulando Ataques de Brute Force com Medusa e Kali Linux). Em ambiente virtual isolado (VirtualBox em rede Host-Only) contra o Metasploitable 2 e DVWA, foram simulados cenários de reconhecimento com Nmap, força bruta em FTP, automação em formulário Web (DVWA), password spraying em SMB com validação de acesso via smbclient, além de scripts de automação, wordlists personalizadas, análise crítica sobre limitações em interfaces web modernas e recomendações práticas de mitigação (MFA, account lockout, hardening de serviços e monitoramento).
